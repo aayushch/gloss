@@ -1014,6 +1014,7 @@ mark.mark {
 	padding: 36px 0 48px;
 	border-top: 1px solid var(--line);
 	display: flex;
+	align-items: center;
 	gap: 24px;
 	flex-wrap: wrap;
 	font-size: 13px;
@@ -1025,9 +1026,11 @@ mark.mark {
 	gap: 18px;
 }
 
-/* PeerPush badge, on its own row at the bottom of the footer. The badge is a
-   PNG served by peerpush.com. It shows a white card with dark text and purple
-   details, so the rules below recolor it to fit this page.
+/* PeerPush badge, the last item in the footer row, to the right of the links.
+   The badge is taller than the footer text, so `.footer` centers its items
+   vertically. The badge is a PNG served by peerpush.com. It shows a white
+   card with dark text and purple details, so the rules below recolor it to
+   fit this page.
    Light theme: the filter changes the purple to a color close to `--accent`,
    and `multiply` blending gives the white card the color of the page
    background.
@@ -1035,7 +1038,6 @@ mark.mark {
    the filter changes the purple to a color close to the dark `--accent`, and
    `screen` blending gives the black card the color of the page background. */
 .footer .peerpush {
-	flex-basis: 100%;
 	display: flex;
 }
 .footer .peerpush img {
